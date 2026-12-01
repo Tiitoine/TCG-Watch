@@ -1,11 +1,11 @@
 {
  "destock-upc-noctali": {
-  "changed": "2026-12-01T02:50:42Z",
-  "price": null,
+  "changed": "2026-12-01T19:59:34Z",
+  "price": 399.9,
   "status": "out"
  },
  "philibert-upc-noctali": {
-  "changed": "2026-12-01T02:50:42Z",
+  "changed": "2026-12-01T19:59:33Z",
   "price": 289.95,
   "status": "out"
  }
